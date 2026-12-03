@@ -23,8 +23,8 @@ h6 {
 
 }
 #main-card {
-     box-shadow: 10px 8px 1px 0px black;
-    width: 375px;
+    box-shadow: 10px 8px 1px 0px black;
+    width: min(100% ,375px);
     background-color:  hsl(0, 0%, 100%);
     border-radius: 20px;
     padding-left: 20px;

@@ -22,7 +22,7 @@ main {
   box-shadow: 10px 8px 0px 0px hsl(0, 0%, 7%);
   width: min(100%, 375px);
   background-color: hsl(0, 0%, 100%);
-  border: 1px solid hsl(0, 0%, 7%);
+  
   border-radius: 20px;
   padding: 20px;
 }
